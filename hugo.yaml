@@ -44,7 +44,7 @@ params:
   keywords: [Blog, Book, Life, TV]
   author: 我
   defaultTheme: auto
-  comments: true
+  comments: false
   ShowPostNavLinks: true
   ShowReadingTime: false
   ShowWordCount: true
