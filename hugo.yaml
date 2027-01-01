@@ -1,4 +1,5 @@
-baseURL: "https://ablog.v6.rocks/"
+# baseURL: "https://ablog.v6.rocks/"
+baseURL: "https://blog.002071.xyz/"
 defaultContentLanguage: zh
 languageCode: zh-cn
 title: 周记
