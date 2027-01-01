@@ -1,8 +1,7 @@
 # baseURL: "https://ablog.v6.rocks/"
 baseURL: "https://blog.002071.xyz/"
 defaultContentLanguage: zh
-# languageCode: zh-cn
-locale: zh-cn
+locale: zh-Hans-CN
 title: 周记
 theme: PaperMod
 
