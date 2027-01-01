@@ -2,7 +2,7 @@
 baseURL: "https://blog.002071.xyz/"
 defaultContentLanguage: zh
 # languageCode: zh-cn
-locale:zh-cn
+locale: zh-cn
 title: 周记
 theme: PaperMod
 
